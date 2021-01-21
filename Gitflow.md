@@ -1,5 +1,3 @@
-# Git flow
-
 ## Base
 develop => Feature branch => PR to develop => develop => master
 
