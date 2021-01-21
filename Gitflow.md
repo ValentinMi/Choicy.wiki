@@ -18,4 +18,8 @@ I have a ticket, his title is "Feature: Add login button to homepage".
 6. Pray to be approved
 7. If not , fix issues and restart to step 3.
 
+## How to commit 
+`type(subject): my action`
+exemple: `feat(homepage): change heading color` or `fix(api-call): change api base url`
+
 
